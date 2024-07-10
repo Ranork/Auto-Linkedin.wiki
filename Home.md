@@ -2,8 +2,8 @@ Welcome to the Auto-Linkedin wiki!
 
 # Contents
 
-1. [Installation](https://github.com/Ranork/Auto-Linkedin/wiki/Installation)
-2. [Client settings](https://github.com/Ranork/Auto-Linkedin/wiki/Client-settings)
+1. [Installation](https://github.com/Ranork/Auto-Linkedin/wiki/1.-Installation)
+2. [Client settings](https://github.com/Ranork/Auto-Linkedin/wiki/2.-Client-settings)
 3. Login with your account
 4. Find profiles
 5. Connection requests

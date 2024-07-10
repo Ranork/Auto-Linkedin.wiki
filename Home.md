@@ -7,5 +7,6 @@ Welcome to the Auto-Linkedin wiki!
 3. Find profiles
 4. Connection requests
 5. Company Invites
+6. Messages
 
 Feel free to ask anything!

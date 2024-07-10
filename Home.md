@@ -3,10 +3,11 @@ Welcome to the Auto-Linkedin wiki!
 # Contents
 
 1. [Installation](https://github.com/Ranork/Auto-Linkedin/wiki/Installation)
-2. Login with your account
-3. Find profiles
-4. Connection requests
-5. Company Invites
-6. Messages
+2. Client settings
+3. Login with your account
+4. Find profiles
+5. Connection requests
+6. Company Invites
+7. Messages
 
 Feel free to ask anything!

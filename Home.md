@@ -12,7 +12,7 @@ Welcome to the Auto-Linkedin wiki!
 
 # Language Settings
 
-1. Türkçe
+1. [Türkçe](https://github.com/Ranork/Auto-Linkedin/wiki/Language-1.-Türkçe)
 
 <br>
 Feel free to ask anything!

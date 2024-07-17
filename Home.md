@@ -10,4 +10,8 @@ Welcome to the Auto-Linkedin wiki!
 6. Company Invites
 7. Messages
 
+# Language Settings
+
+1. Türkçe
+
 Feel free to ask anything!

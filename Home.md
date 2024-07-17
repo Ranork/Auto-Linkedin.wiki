@@ -11,6 +11,7 @@ Welcome to the Auto-Linkedin wiki!
 7. Messages
 
 # Language Settings
+Client needs language settings if you are not using english os.
 
 1. [Türkçe](https://github.com/Ranork/Auto-Linkedin/wiki/Language-1.-Türkçe)
 
